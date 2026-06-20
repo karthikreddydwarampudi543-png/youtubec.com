@@ -1,3 +1,4 @@
+ HEAD
 body{
     background-color: black;
 }
@@ -610,4 +611,618 @@ margin-left:7px;
   font-size: 12px;
   color: #aaa;
   margin-top: 4px;
+}
+body{
+    background-color: black;
+}
+
+.menu{
+  background-color: transparent;
+  border: none;
+  margin-left:12px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 8px;
+  padding-right: 8px;
+}
+.menu:hover{
+  cursor:pointer;
+  background-color:rgb(152, 150, 150);
+  border-radius: 100px;
+  
+}
+.youtube{
+  background-color: transparent;
+  color: white;
+  border: none;
+  padding-top: 18px;
+  padding-bottom: 18px;
+  padding-left: 16px;
+  padding-right: 14px;
+  margin-right:250px;
+}
+.search{
+  font-size: 16px;
+  background-color:transparent;
+  color:rgb(244, 240, 240);
+  border-width: 1px;
+  border-style: solid;
+  border-radius:0px 20px 20px 0px;
+  border-color: rgb(140, 138, 138);
+  padding-top: 22px;
+  padding-right: 4px;
+  padding-bottom: 10px;
+  padding-left: 16px;
+  border-radius:25px;
+  width:500px;
+  height:10px;
+  margin-right:5px;
+  margin-top:0px;
+   
+}
+.search:hover{
+  border-color:rgb(237, 19, 77);
+  box-shadow: 0 0 8px rgb(237, 19, 77);
+   transition: border-color 1s;
+}
+
+.search.clicked {
+  border-color: rgb(56, 77, 237);
+}
+
+ 
+  
+.mic {
+  /* Centering Fixes */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0; /* Removed uneven paddings that break centering */
+  
+  height: 45px;
+  width: 45px;
+  border-radius: 50%;
+  background-color: rgb(45, 44, 44);
+  border: none;
+  cursor: pointer;
+  
+  /* Opacity & Transition Basics */
+  opacity: 1.1; /* Base opacity (slightly see-through) */
+  /* Put the transition HERE so it applies to ALL states smoothly */
+  transition: background-color 0.4s, box-shadow 0.4s, opacity 0.4s; 
+}
+
+.mic:hover {
+  opacity: 1; /* Becomes fully bright on hover */
+  background-color: rgb(140, 138, 138);
+  box-shadow: 0 0 5px rgb(241, 238, 238);
+}
+
+.mic:active {
+  opacity: 0.6; /* Dims down slightly when clicked */
+  background-color: rgb(88, 87, 87);
+}
+.create {
+  
+  background-color:rgb(45, 44, 44);
+  color: rgb(255, 255, 255);
+  cursor: pointer; 
+  border: none; /* keeps border structure */
+  margin-left: 250px;
+  border-radius: 90px;
+  padding: 8px 8px 8px 8px; /* shorthand for top/bottom and left/right */
+  display: inline-flex; /* better for icon + text alignment */
+  align-items: center; /* vertically centers children */
+  opacity: 1;
+  padding-left:12px;
+  line-height: 36px;
+  height:36px;/*height of button*/
+  width: 105px;
+}
+.create:hover{
+  background-color:rgb(88, 87, 87) ;
+}
+.text{
+   font-size: 14px;
+  font-family: Arial, sans-serif;
+   align-items: center;
+   padding-left:3px;
+   font-weight:bold;
+
+}
+.bell{
+  background-color:transparent;
+  border:none;
+  margin-left:8px;
+  border-radius:80px;
+  padding-top:5px;
+  cursor: pointer;
+  
+  
+}
+.bell:hover{
+  background-color:rgb(140, 138, 138) ;
+   box-shadow:0 0 5px rgb(241, 238, 238);
+    transition: background-color 0.4s,color 0.4s;
+}
+.profile {
+  border: none;       /* optional: remove default button border */
+  background:none;   /* optional: remove default button background */
+  padding: 0;         /* keeps button tight around the image */
+  cursor: pointer;
+}
+
+.pic img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;   /* makes the image circular */
+  object-fit: cover;    /* ensures the image fills the circle */
+  display: block;  
+  margin-left:15px; 
+  margin-right:10px;    /* removes inline spacing issues */
+}
+
+.home{
+  background:none;
+  margin-top:10px;
+  width:64px;
+  height:70px;
+  border-radius:8px;
+  align-items:center;
+  border:none;
+  cursor: pointer;
+
+}
+.home:hover{
+  background-color:rgb(91, 89, 89);
+}
+.homet{
+  color:white;
+  font-family:Roboto, Arial, sans-serif; 
+  font-size:11px;
+  cursor: pointer;
+}
+.short{
+  background:none;
+  margin-top:10px;
+  width:64px;
+  height:70px;
+  border-radius:8px;
+  align-items:center;
+  border:none;
+  cursor: pointer;
+  display:block;
+}
+.short:hover{
+  background-color:rgb(91, 89, 89);
+}
+.shorts{
+  color:white;
+  font-family:Roboto, Arial, sans-serif; 
+  font-size:11px;
+  cursor: pointer;
+}
+.sub{
+  background:none;
+  margin-top:10px;
+  width:70px;
+  height:70px;
+  border-radius:8px;
+  align-items:center;
+  border:none;
+  cursor: pointer;
+  text-align:center;
+  display:block;
+  
+}
+.sub:hover{
+  background-color:rgb(91, 89, 89);
+}
+.subs{
+  color:white;
+  font-family:Roboto, Arial, sans-serif; 
+  font-size:11px;
+  cursor: pointer;
+}
+.you {
+  background: none;
+  margin-top: 10px;
+  width: 70px;
+  height: 70px;             /* let height adjust naturally */
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  text-align: center;       /* centers text below the icon */
+  display: flex;
+  flex-direction: column;   /* stack icon and text vertically */
+  align-items: center;      /* center horizontally */
+  padding-top: 15px;
+}
+
+.you:hover {
+  background-color: rgb(91, 89, 89);
+}
+
+.your {
+  color: white;
+  font-family: Roboto, Arial, sans-serif;
+  font-size: 11px;
+  margin-top: 4px;          /* small gap between icon and text */
+  cursor: pointer;
+}
+.all{
+  margin-left:25px;
+  vertical-align: 33px;
+  background:rgb(60, 59, 59);
+  color:white;
+  width:40px;
+  height:35px;
+  border-radius:8px;
+  align-items: center;
+  border:none;
+  font-weight:bold;
+  font-family: Roboto, "Arial", sans-serif;
+  cursor:pointer;
+}
+.all:hover{
+  background:rgb(255, 255, 255);
+  color:black;
+  transition:background-color 0.4s,color 0.4s ;
+}
+.mix{
+  margin-left:7px;
+  vertical-align: 33px;
+  background:rgb(62, 61, 61);
+  color:white;
+  border-radius:8px;
+  align-items: center;
+  border:none;
+  font-weight:bold;
+  font-family: Roboto, "Arial", sans-serif;
+  cursor:pointer;
+  width:55px;
+  height:30px;
+}
+.mix:hover{
+  background:rgb(255, 255, 255);
+  color:black;
+  transition:background-color 0.4s,color 0.4s ;
+}
+.music{
+  margin-left:7px;
+  vertical-align: 33px;
+  background:rgb(62, 61, 61);
+  color:white;
+  border-radius:8px;
+  align-items: center;
+  border:none;
+  font-weight:bold;
+  font-family: Roboto, "Arial", sans-serif;
+  cursor:pointer;
+  width:55px;
+  height:30px;
+}
+.music:hover{
+  background:rgb(255, 255, 255);
+  color:black;
+  transition:background-color 0.4s,color 0.4s ;
+}
+.game{
+  margin-left:7px;
+  vertical-align: 33px;
+  background:rgb(62, 61, 61);
+  color:white;
+  border-radius:8px;
+  align-items: center;
+  border:none;
+  font-weight:bold;
+  font-family: Roboto, "Arial", sans-serif;
+  cursor:pointer;
+  width:60px;
+  height:30px;
+}
+.game:hover{
+  background:rgb(255, 255, 255);
+  color:black;
+  transition:background-color 0.4s,color 0.4s ;
+}
+.pod{
+ margin-left:7px;
+  vertical-align: 33px;
+  background:rgb(62, 61, 61);
+  color:white;
+  border-radius:8px;
+  align-items: center;
+  border:none;
+  font-weight:bold;
+  font-family: Roboto, "Arial", sans-serif;
+  cursor:pointer;
+  width:75px;
+  height:30px;
+}
+.pod:hover{
+  background:rgb(255, 255, 255);
+  color:black;
+  transition:background-color 0.4s,color 0.4s ;
+}
+.data{
+  margin-left:7px;
+  vertical-align: 33px;
+  background:rgb(62, 61, 61);
+  color:white;
+  border-radius:8px;
+  align-items: center;
+  border:none;
+  font-weight:bold;
+  font-family: Roboto, "Arial", sans-serif;
+  cursor:pointer;
+  width:110px;
+  height:30px;
+}
+.data:hover{
+  background:rgb(255, 255, 255);
+  color:black;
+  transition:background-color 0.4s,color 0.4s ;
+}
+
+.tamil{
+   margin-left:7px;
+  vertical-align: 33px;
+  background:rgb(62, 61, 61);
+  color:white;
+  border-radius:8px;
+  align-items: center;
+  border:none;
+  font-weight:bold;
+  font-family: Roboto, "Arial", sans-serif;
+  cursor:pointer;
+  width:110px;
+  height:30px;
+}
+.tamil:hover{
+  background:rgb(255, 255, 255);
+  color:black;
+  transition:background-color 0.4s,color 0.4s ;
+}
+.telugu{
+   margin-left:7px;
+  vertical-align: 33px;
+  background:rgb(62, 61, 61);
+  color:white;
+  border-radius:8px;
+  align-items: center;
+  border:none;
+  font-weight:bold;
+  font-family: Roboto, "Arial", sans-serif;
+  cursor:pointer;
+  width:110px;
+  height:30px;
+
+}
+.telugu:hover{
+  background:rgb(255, 255, 255);
+  color:black;
+  transition:background-color 0.4s,color 0.4s ;
+}
+.prog{
+   margin-left:7px;
+  vertical-align: 33px;
+  background:rgb(62, 61, 61);
+  color:white;
+  border-radius:8px;
+  align-items: center;
+  border:none;
+  font-weight:bold;
+  font-family: Roboto, "Arial", sans-serif;
+  cursor:pointer;
+  width:160px;
+  height:30px;
+}
+.prog:hover{
+  background:rgb(255, 255, 255);
+  color:black;
+  transition:background-color 0.4s,color 0.4s ;
+}
+.gadget{
+  margin-left:7px;
+  vertical-align: 33px;
+  background:rgb(62, 61, 61);
+  color:white;
+  border-radius:8px;
+  align-items: center;
+  border:none;
+  font-weight:bold;
+  font-family: Roboto, "Arial", sans-serif;
+  cursor:pointer;
+  width:70px;
+  height:30px;
+}
+.gadget:hover{
+  background:rgb(255, 255, 255);
+  color:black;
+  transition:background-color 0.4s,color 0.4s ;
+}
+.car{
+  margin-left:7px;
+  vertical-align: 33px;
+  background:rgb(62, 61, 61);
+  color:white;
+  border-radius:8px;
+  align-items: center;
+  border:none;
+  font-weight:bold;
+  font-family: Roboto, "Arial", sans-serif;
+  cursor:pointer;
+  width:55px;
+  height:30px;
+}
+.car:hover{
+  background:rgb(255, 255, 255);
+  color:black;
+  transition:background-color 0.4s,color 0.4s ;
+}
+.bike{
+  margin-left:7px;
+  vertical-align: 33px;
+  background:rgb(62, 61, 61);
+  color:white;
+  border-radius:8px;
+  align-items: center;
+  border:none;
+  font-weight:bold;
+  font-family: Roboto, "Arial", sans-serif;
+  cursor:pointer;
+  width:55px;
+  height:30px;
+}
+.bike:hover{
+  background:rgb(255, 255, 255);
+  color:black;
+  transition:background-color 0.4s,color 0.4s ;
+}
+.trade{
+  margin-left:7px;
+  vertical-align: 33px;
+  background:rgb(62, 61, 61);
+  color:white;
+  border-radius:8px;
+  align-items: center;
+  border:none;
+  font-weight:bold;
+  font-family: Roboto, "Arial", sans-serif;
+  cursor:pointer;
+  width:60px;
+  height:30px;
+}
+.trade:hover{
+  background:rgb(255, 255, 255);
+  color:black;
+  transition:background-color 0.4s,color 0.4s ;
+}
+.trend{
+margin-left:7px;
+  vertical-align: 33px;
+  background:rgb(62, 61, 61);
+  color:white;
+  border-radius:8px;
+  align-items: center;
+  border:none;
+  font-weight:bold;
+  font-family: Roboto, "Arial", sans-serif;
+  cursor:pointer;
+  width:65px;
+  height:30px;
+}
+.trend:hover{
+   background:rgb(255, 255, 255);
+  color:black;
+  transition:background-color 0.4s,color 0.4s ;
+}
+.ai{
+  margin-left:7px;
+  vertical-align: 33px;
+  background:rgb(60, 59, 59);
+  color:white;
+  width:40px;
+  height:35px;
+  border-radius:8px;
+  align-items: center;
+  border:none;
+  font-weight:bold;
+  font-family: Roboto, "Arial", sans-serif;
+  cursor:pointer;
+}
+.ai:hover{
+   background:rgb(255, 255, 255);
+  color:black;
+  transition:background-color 0.4s,color 0.4s ;
+}
+.new{
+  margin-left:7px;
+  
+  vertical-align: 33px;
+  background:rgb(62, 61, 61);
+  color:white;
+  border-radius:8px;
+  align-items: center;
+  border:none;
+  font-weight:bold;
+  font-family: Roboto, "Arial", sans-serif;
+  cursor:pointer;
+  width:110px;
+  height:30px;
+}
+.new:hover{
+   background:rgb(255, 255, 255);
+  color:black;
+  transition:background-color 0.4s,color 0.4s ;
+}
+/* Container that aligns video cards side-by-side */
+.videos-grid-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 15px;
+  position: absolute;
+  top: 150px; 
+  left: 100px;
+  right: 20px;
+}
+
+/* Individual wrapper style rules for each card component */
+.video-card {
+  display: flex;
+  flex-direction: column;
+  width: 450px;
+}
+
+/* Unified styling rule for thumbnails */
+.video-thumbnail {
+  width: 100%;
+  height: 253px; /* standard 16:9 box aspect ratio dimension */
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+/* Adjusted alignment setup for text metadata layout */
+.video-info-container {
+  display: flex;       
+  align-items: flex-start; 
+  margin-top: 12px;  
+}
+
+.channel-avatar {
+  width: 36px;         
+  height: 36px;
+  border-radius: 50%;  
+  margin-right: 12px;  
+}
+
+.video-text-details {
+  display: flex;
+  flex-direction: column; 
+}
+
+.video-title {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #f1f1f1;      
+  margin: 0 0 4px 0;   
+  line-height: 20px;
+}
+
+.channel-name {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  color: #aaa;         
+  margin: 0;
+}
+
+.views {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 4px;
+ 
 }
